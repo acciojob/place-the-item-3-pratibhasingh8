@@ -1,2 +1,21 @@
 
-/* Your CSS Code here. */
+/* Your CSS Code here. */.holder {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+/* Optional styling for visibility */
+.item {
+  width: 150px;
+  height: 100px;
+  background-color: #4f46e5;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  font-family: sans-serif;
+  border-radius: 6px;
+}
