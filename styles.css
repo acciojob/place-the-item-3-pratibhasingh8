@@ -1,5 +1,6 @@
 
-/* Your CSS Code here. */.holder {
+/* Your CSS Code here. */
+.holder {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
